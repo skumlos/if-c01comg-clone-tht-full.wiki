@@ -1,0 +1,1 @@
+Take the if-c01comg.zip in the /plot dir for services like JLCPCB who don't do kicad files directly, as this file includes the gerbers and so on.
